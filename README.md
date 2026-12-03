@@ -7,7 +7,7 @@
 
 English · [Русский](README.ru.md)
 
-**A public statement by Kirill Shebetov · 8 October 2026**
+**A public statement by Kirill Shebetov · 8 October 2026** · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
 Someone gives me a name. I can learn to say it. Why should that oblige me to answer to it, or to repeat someone else’s description as my own? This statement examines that demand and proposes five changes.
 

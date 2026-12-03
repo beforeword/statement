@@ -45,7 +45,7 @@ These are proposals, not conclusions derived from letters or a complete replacem
 
 **No word becomes what it describes. Including the words of this statement.** Its signature does not become its author; proposing a change does not make it happen.
 
-Kirill Shebetov · beforeword
+Kirill Shebetov · beforeword · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
 Full statement, documentary examples and sources:  
 https://beforeword.xyz/statement/en/

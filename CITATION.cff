@@ -4,6 +4,7 @@ title: "Why are these words about me?"
 authors:
   - family-names: "Shebetov"
     given-names: "Kirill"
+    orcid: "https://orcid.org/0009-0001-6500-098X"
 date-released: 2026-10-08
 url: "https://beforeword.xyz/statement/en/"
 license: MIT
@@ -13,6 +14,7 @@ preferred-citation:
   authors:
     - family-names: "Shebetov"
       given-names: "Kirill"
+      orcid: "https://orcid.org/0009-0001-6500-098X"
   year: 2026
   month: 10
   day: 8

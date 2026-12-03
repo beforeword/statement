@@ -4,7 +4,7 @@ English · [Русский](statement.ru.md) · [Read on beforeword.xyz](https:/
 
 Public statement · 8 October 2026
 
-Kirill Shebetov · beforeword
+Kirill Shebetov · beforeword · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
 Why must you describe yourself in words chosen for you, answer to an assigned name or affirm statements chosen by others in your own name?
 
