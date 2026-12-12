@@ -1,4 +1,4 @@
-<p><a href="https://beforeword.xyz/"><picture>
+<p><a href="https://beforeword.xyz/ru/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-dark.png">
   <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-light.png" width="152" alt="Beforeword">
 </picture></a></p>
@@ -11,7 +11,7 @@
 
 Мне дали имя. Я могу научиться его произносить. Почему это обязывает меня откликаться на него или повторять от своего имени чужие слова обо мне? В заявлении я разбираю это требование и предлагаю пять изменений.
 
-[Прочитать заявление на сайте Beforeword](https://beforeword.xyz/statement/) · [Открыть краткую версию](brief.ru.md)
+[Прочитать заявление на сайте Beforeword](https://beforeword.xyz/ru/statement/) · [Открыть краткую версию](brief.ru.md)
 
 ## Начать с написания
 
@@ -54,12 +54,12 @@
 
 ## Продолжить чтение
 
-[Прочитать общее предложение Beforeword](https://beforeword.xyz/proposal/) о том, что изменится, если снять требование принимать выученные слова и числа за себя, за других или за сам мир.
+[Прочитать общее предложение Beforeword](https://beforeword.xyz/ru/proposal/) о том, что изменится, если снять требование принимать выученные слова и числа за себя, за других или за сам мир.
 
-- [«Ты меня понял?»](https://beforeword.xyz/research/understanding/)
-- [«Чтение как клетка»](https://beforeword.xyz/research/reading-as-enclosure/)
-- [«Слова о себе и решения по записям»](https://beforeword.xyz/research/words-and-decisions/)
-- [«Прекратить лишение свободы за слова»](https://beforeword.xyz/research/words-and-imprisonment/)
+- [«Ты меня понял?»](https://beforeword.xyz/ru/research/understanding/)
+- [«Чтение как клетка»](https://beforeword.xyz/ru/research/reading-as-enclosure/)
+- [«Слова о себе и решения по записям»](https://beforeword.xyz/ru/research/words-and-decisions/)
+- [«Прекратить лишение свободы за слова»](https://beforeword.xyz/ru/research/words-and-imprisonment/)
 
 Эти работы продолжают разбор; они не представлены как независимое подтверждение предложений выше.
 
@@ -69,4 +69,4 @@
 
 [mail@beforeword.xyz](mailto:mail@beforeword.xyz) · [Лицензия](LICENSE)
 
-[Beforeword на GitHub](https://github.com/beforeword) · [Сайт Beforeword](https://beforeword.xyz/)
+[Beforeword на GitHub](https://github.com/beforeword) · [Сайт Beforeword](https://beforeword.xyz/ru/)
