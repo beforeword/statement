@@ -1,4 +1,4 @@
-<p><a href="https://beforeword.xyz/en/"><picture>
+<p><a href="https://beforeword.xyz/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-dark.png">
   <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-light.png" width="152" alt="Beforeword">
 </picture></a></p>
@@ -11,7 +11,7 @@ English · [Русский](README.ru.md)
 
 Someone gives me a name. I can learn to say it. Why should that oblige me to answer to it, or to repeat someone else’s description as my own? This statement examines that demand and proposes five changes.
 
-[Read the statement on Beforeword](https://beforeword.xyz/statement/en/) · [Read the short version](brief.en.md)
+[Read the statement on Beforeword](https://beforeword.xyz/statement/) · [Read the short version](brief.en.md)
 
 ## Start with the writing
 
@@ -54,12 +54,12 @@ Constructed examples, the author's personal account and passages from documents 
 
 ## Continue the reading
 
-[Read the wider Beforeword proposal](https://beforeword.xyz/proposal/en/) on what would change if nobody had to accept the words and numbers they learn as who they are, who others are or what the world is.
+[Read the wider Beforeword proposal](https://beforeword.xyz/proposal/) on what would change if nobody had to accept the words and numbers they learn as who they are, who others are or what the world is.
 
-- [“Did You Understand Me?”](https://beforeword.xyz/research/understanding/en/)
-- [Reading as Enclosure](https://beforeword.xyz/research/reading-as-enclosure/en/)
-- [Self-description and decisions based on records](https://beforeword.xyz/research/words-and-decisions/en/)
-- [End imprisonment for words](https://beforeword.xyz/research/words-and-imprisonment/en/)
+- [“Did You Understand Me?”](https://beforeword.xyz/research/understanding/)
+- [Reading as Enclosure](https://beforeword.xyz/research/reading-as-enclosure/)
+- [Self-description and decisions based on records](https://beforeword.xyz/research/words-and-decisions/)
+- [End imprisonment for words](https://beforeword.xyz/research/words-and-imprisonment/)
 
 These studies continue the examination; they are not independent support for the proposals above.
 
@@ -69,4 +69,4 @@ These studies continue the examination; they are not independent support for the
 
 [mail@beforeword.xyz](mailto:mail@beforeword.xyz) · [License](LICENSE)
 
-[Beforeword on GitHub](https://github.com/beforeword) · [Beforeword website](https://beforeword.xyz/en/)
+[Beforeword on GitHub](https://github.com/beforeword) · [Beforeword website](https://beforeword.xyz/)
