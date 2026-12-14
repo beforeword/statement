@@ -5,46 +5,49 @@
 
 # Why are these words about me?
 
-English · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md)
 
-**A public statement by Kirill Shebetov · 8 October 2026** · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
+Kirill Shebetov · Public statement · 8 October 2026 · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
-Someone gives me a name. I can learn to say it. Why should that oblige me to answer to it, or to repeat someone else’s description as my own? This statement examines that demand and proposes five changes.
+> I BREATHE.
 
-[Read the statement on Beforeword](https://beforeword.xyz/statement/) · [Read the short version](brief.en.md)
+Did I just tell you something about myself? Or did someone ask me to copy a line?
 
-## Start with the writing
+[Both tasks](statement.en.md#copying) can leave exactly the same marks on the page. Now imagine that I have to put my name to a sentence someone else chose before I can collect my diploma. **Where in my handwriting do you see my consent?**
 
-![The same strokes in three arrangements: separate strokes, letters, BREATHE](graphics/strokes-en-print-wide.svg)
+[Original statement](statement.en.md) · [Short version](brief.en.md) · [Five proposed changes](#changes) · [Current web edition](https://beforeword.xyz/statement/)
 
-The same strokes are arranged into letters and then into “BREATHE”. Reading it as an English word requires knowing the marks and their use. **The writing has not become breathing.**
+## What did I learn to read?
 
-Now add:
+![The same strokes shown separately, arranged into letters, then spelling BREATHE](graphics/strokes-en-print-wide.svg)
 
-> You are breathing.  
-> Confirm that this describes you.
+I had to learn which strokes to read as letters and how to say the word they spell. I can write “BREATHE” a hundred times. None of those marks becomes a breath.
 
-A description and a demand for a response have been added. Writing these further lines does not itself justify applying the description or requiring agreement.
+Other people gave me a name before I could answer. They taught me to use their words to describe myself, other people and the world. Why should any of us have to accept those descriptions as who we are, who others are or what the world is?
 
-The statement examines what is required when words are taught and records are used: describing yourself, answering to a name and affirming a prescribed statement. It asks what grounds are offered for each requirement and proposes changes.
+**A word does not become what it names.** That includes “name”, “consent”, “evidence” and every word of this statement.
+
+## What was required for a diploma?
+
+The court’s opinion in [*Corder*](statement.en.md#corder) describes a condition for receiving a diploma. A graduate had to publish a sentence chosen by the school in her own name. Read the passage alongside [*Barnette*](statement.en.md#barnette) and the [source notes](statement.en.md#materials). The statement distinguishes the documents, my own account and examples I made up, including the two tasks above.
+
+<a id="changes"></a>
 
 ## Five proposed changes
 
-1. Review compulsory teaching requirements. Stop requiring people to affirm prescribed statements in their own name.
-2. End the requirement to answer to an assigned name. Examine responding, identifying a record and signing a document separately.
-3. Present each demand, its grounds and the authority claimed.
-4. Distinguish correcting a record from ending its use.
-5. Separate an answer, its assessment and the decision—including for AI.
+In the [original statement](statement.en.md#declaration) I ask those who set the rules to make five changes.
 
-These are proposals, not rules already in force or conclusions obtained from the letters. The [full statement](statement.en.md) sets out their reasons and limits.
+1. Review what people are required to learn. Stop requiring them to affirm prescribed statements in their own name.
+2. Stop requiring people to answer to an assigned name. Treat responding, identifying a record and signing a document as separate questions.
+3. Say what you require, on what grounds and by what authority.
+4. If someone asks you to stop using a record, consider that request even if the record has been corrected.
+5. Distinguish the answer from the assessment and the decision based on it. Apply the same distinction to AI.
 
-Constructed examples, the author's personal account and passages from documents are identified separately. The [source notes](statement.en.md#materials) explain how each document is used and what it does not establish.
+These are proposals for public discussion. Publishing them does not put them into effect. The distinction between a word and what it names does not, on its own, settle what we should require of one another.
 
-**No word becomes what it describes. Including the words of this statement.**
+## The original publication
 
-## Editions and downloads
-
-[Full text](statement.en.md) · [Short text](brief.en.md) · [Full PDF](pdf/statement.en.pdf) · [Short PDF](pdf/brief.en.pdf)
+[Full text](statement.en.md) · [Short version](brief.en.md) · [Full PDF](pdf/statement.en.pdf) · [Short PDF](pdf/brief.en.pdf) · [Citation](CITATION.cff)
 
 ## A related proposal for AI products
 
@@ -52,16 +55,16 @@ Constructed examples, the author's personal account and passages from documents 
 
 [Русский](product-defaults/proposal.ru.md) · [Sources and limits](product-defaults/sources.md) · [Review criteria](product-defaults/review.md) · [Submission text](product-defaults/submission.en.md)
 
-## Continue the reading
+## Who can drop the requirement?
 
-[Read the wider Beforeword proposal](https://beforeword.xyz/proposal/) on what would change if nobody had to accept the words and numbers they learn as who they are, who others are or what the world is.
+My [wider proposal](https://beforeword.xyz/proposal/) applies to everyone. No one should be required to learn, repeat, understand or accept a language or descriptions of themselves, others or the world. Whoever imposes the requirement can withdraw it without waiting for the other person to learn to refuse, explain a refusal or offer a replacement. Communication, education and help must remain available to everyone.
+
+These studies continue the inquiry. I do not cite my own work as independent evidence for the proposals above.
 
 - [“Did You Understand Me?”](https://beforeword.xyz/research/understanding/)
 - [Reading as Enclosure](https://beforeword.xyz/research/reading-as-enclosure/)
 - [Self-description and decisions based on records](https://beforeword.xyz/research/words-and-decisions/)
 - [End imprisonment for words](https://beforeword.xyz/research/words-and-imprisonment/)
-
-These studies continue the examination; they are not independent support for the proposals above.
 
 ## Respond
 
